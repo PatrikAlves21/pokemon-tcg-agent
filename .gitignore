@@ -1,11 +1,26 @@
-node_modules
+# Segredos: só o .env.example, sem valores, vai para o repositório
 .env*
 !.env.example
-.eve
-.vercel
-.next
-.output
-.nitro
-dist
-.DS_Store
+*.pem
+*.key
+
+# Dados pessoais: preços pagos, coleção e histórico de avaliações
+data/private/
+
+# Configuração local de editores e assistentes
+.claude/settings.local.json
+CLAUDE.local.md
+.idea/
+.vscode/
+
+# Dependências e artefatos
+node_modules/
+.eve/
+.vercel/
+.next/
+.output/
+.nitro/
+dist/
 *.tsbuildinfo
+*.log
+.DS_Store

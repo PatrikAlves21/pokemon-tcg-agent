@@ -55,3 +55,12 @@ A setup may report `eve link` as a prerequisite; run it, then retry the continua
 ## Validate the change
 
 Run the validation the task requests. When it does not establish the behavior you changed, run the narrowest relevant check.
+
+## Convenções deste projeto
+
+- Textos para pessoas e para o modelo ficam em português do Brasil. Identificadores, em inglês.
+- `agent/tools/*.ts` são finos: schema, descrição e uma chamada a `agent/lib/`. Lógica e rede ficam em `lib/`, com testes em `tests/`.
+- Imports internos usam `#lib/arquivo.ts`, com extensão, para rodar também no `node --test`.
+- Regra de conteúdo: o que vale sempre vai em `instructions.md`; procedimento de uma tarefa vai em `skills/`; conta ou acesso externo vai em `tools/`.
+- Nunca faça commit de chaves, preços pagos ou histórico de usuários. Exemplos usam dados fictícios.
+- Antes de concluir uma mudança, rode `npm run check`.
